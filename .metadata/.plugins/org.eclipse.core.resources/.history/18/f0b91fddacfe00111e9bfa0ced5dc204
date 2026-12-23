@@ -1,0 +1,14 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+package Servlets;
+
+import java.io.IOException;
+
+public class HelloServlet {
+   public HelloServlet() {
+      throw new Error("Unresolved compilation problems: \n\tThe import jakarta cannot be resolved\n\tThe import jakarta cannot be resolved\n\tThe import jakarta cannot be resolved\n\tThe import jakarta cannot be resolved\n\tThe import jakarta cannot be resolved\n\tHttpServlet cannot be resolved to a type\n\tHttpServletRequest cannot be resolved to a type\n\tHttpServletResponse cannot be resolved to a type\n\tServletException cannot be resolved to a type\n");
+   }
+
+   protected void doGet(HttpServletRequest var1, HttpServletResponse var2) throws ServletException, IOException {
+      throw new Error("Unresolved compilation problems: \n\tHttpServletRequest cannot be resolved to a type\n\tHttpServletResponse cannot be resolved to a type\n\tServletException cannot be resolved to a type\n");
+   }
+}

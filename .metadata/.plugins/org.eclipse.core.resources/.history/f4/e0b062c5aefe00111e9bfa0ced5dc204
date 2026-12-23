@@ -1,0 +1,5 @@
+ackage Servlets;
+
+public @interface webServelet {
+
+}
