@@ -279,3 +279,250 @@ java.net.UnknownHostException: jakarta.ee
 
 !ENTRY org.eclipse.wst.server.core 4 0 2026-12-23 17:23:27.041
 !MESSAGE Server Tomcat v11.0 Server at localhost failed to start.
+!SESSION 2026-12-24 13:47:12.265 -----------------------------------------------
+eclipse.buildId=4.42.0.20261203-0506
+java.version=25.0.5.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-24 13:47:56.535
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-24 13:48:09.937
+!MESSAGE Logback config file: D:\Advance Java\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.301.20261109-0631.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-12-24 13:48:22.087
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\khush'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-24 13:48:29.667
+!MESSAGE [LS:HTML Language Server (VSCode)][Error]	Unhandled exception: Unhandled method workspace/diagnostic
+Error: Unhandled method workspace/diagnostic
+    at xp (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:7:228)
+    at Cp (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:6:7617)
+    at Immediate.<anonymous> (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:6:7287)
+    at process.processImmediate (node:internal/timers:574:21)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-24 13:51:29.401
+!MESSAGE [LS:HTML Language Server (VSCode)][Error]	Unhandled exception: Unhandled method workspace/diagnostic
+Error: Unhandled method workspace/diagnostic
+    at xp (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:7:228)
+    at Cp (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:6:7617)
+    at Immediate.<anonymous> (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:6:7287)
+    at process.processImmediate (node:internal/timers:574:21)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-24 14:24:47.264
+!MESSAGE [LS:HTML Language Server (VSCode)][Error]	Unhandled exception: Unhandled method workspace/diagnostic
+Error: Unhandled method workspace/diagnostic
+    at xp (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:7:228)
+    at Cp (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:6:7617)
+    at Immediate.<anonymous> (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:6:7287)
+    at process.processImmediate (node:internal/timers:574:21)
+
+!ENTRY org.eclipse.ui.ide.application 4 0 2026-12-24 17:21:36.739
+!MESSAGE Not properly disposed SWT resource
+!STACK 0
+java.lang.Error: SWT Resource was not properly disposed
+	at org.eclipse.swt.graphics.Resource.initNonDisposeTracking(Resource.java:191)
+	at org.eclipse.swt.graphics.Resource.<init>(Resource.java:124)
+	at org.eclipse.swt.graphics.Image.<init>(Image.java:770)
+	at org.eclipse.jface.resource.URLImageDescriptor.createImage(URLImageDescriptor.java:303)
+	at org.eclipse.jface.resource.ImageDescriptor.createImage(ImageDescriptor.java:327)
+	at org.eclipse.jface.resource.ImageDescriptor.createImage(ImageDescriptor.java:305)
+	at org.eclipse.jst.jee.ui.internal.navigator.web.WebAppProvider.getWeb50Image(WebAppProvider.java:181)
+	at org.eclipse.jst.jee.ui.internal.navigator.web.WebAppProvider.getImage(WebAppProvider.java:115)
+	at org.eclipse.jst.jee.ui.internal.navigator.Web25LabelProvider.getImage(Web25LabelProvider.java:47)
+	at org.eclipse.ui.internal.navigator.NavigatorContentServiceLabelProvider.findImage(NavigatorContentServiceLabelProvider.java:209)
+	at org.eclipse.ui.internal.navigator.NavigatorContentServiceLabelProvider.getColumnImage(NavigatorContentServiceLabelProvider.java:112)
+	at org.eclipse.ui.internal.navigator.NavigatorContentServiceLabelProvider.getImage(NavigatorContentServiceLabelProvider.java:104)
+	at org.eclipse.ui.internal.navigator.NavigatorDecoratingLabelProvider$StyledLabelProviderAdapter.getImage(NavigatorDecoratingLabelProvider.java:63)
+	at org.eclipse.jface.viewers.DelegatingStyledCellLabelProvider.getImage(DelegatingStyledCellLabelProvider.java:199)
+	at org.eclipse.jface.viewers.DecoratingStyledCellLabelProvider.getImage(DecoratingStyledCellLabelProvider.java:176)
+	at org.eclipse.jface.viewers.DelegatingStyledCellLabelProvider.update(DelegatingStyledCellLabelProvider.java:125)
+	at org.eclipse.jface.viewers.DecoratingStyledCellLabelProvider.update(DecoratingStyledCellLabelProvider.java:136)
+	at org.eclipse.jface.viewers.ViewerColumn.refresh(ViewerColumn.java:149)
+	at org.eclipse.jface.viewers.AbstractTreeViewer.doUpdateItem(AbstractTreeViewer.java:1006)
+	at org.eclipse.jface.viewers.AbstractTreeViewer$UpdateItemSafeRunnable.run(AbstractTreeViewer.java:156)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.jface.util.SafeRunnable.run(SafeRunnable.java:169)
+	at org.eclipse.jface.viewers.AbstractTreeViewer.doUpdateItem(AbstractTreeViewer.java:1080)
+	at org.eclipse.jface.viewers.StructuredViewer$UpdateItemSafeRunnable.run(StructuredViewer.java:426)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.jface.util.SafeRunnable.run(SafeRunnable.java:169)
+	at org.eclipse.jface.viewers.StructuredViewer.updateItem(StructuredViewer.java:2113)
+	at org.eclipse.jface.viewers.AbstractTreeViewer.createTreeItem(AbstractTreeViewer.java:898)
+	at org.eclipse.jface.viewers.AbstractTreeViewer.createChildren(AbstractTreeViewer.java:876)
+	at org.eclipse.jface.viewers.TreeViewer.createChildren(TreeViewer.java:612)
+	at org.eclipse.jface.viewers.AbstractTreeViewer.createChildren(AbstractTreeViewer.java:823)
+	at org.eclipse.jface.viewers.AbstractTreeViewer.handleTreeExpand(AbstractTreeViewer.java:1609)
+	at org.eclipse.jface.viewers.TreeViewer.handleTreeExpand(TreeViewer.java:905)
+	at org.eclipse.jface.viewers.AbstractTreeViewer$3.treeExpanded(AbstractTreeViewer.java:1621)
+	at org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:174)
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:87)
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:4362)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1217)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1241)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1226)
+	at org.eclipse.swt.widgets.Tree.wmNotifyChild(Tree.java:7677)
+	at org.eclipse.swt.widgets.Control.wmNotify(Control.java:6012)
+	at org.eclipse.swt.widgets.Composite.wmNotify(Composite.java:1921)
+	at org.eclipse.swt.widgets.Control.WM_NOTIFY(Control.java:5581)
+	at org.eclipse.swt.widgets.Control.windowProc(Control.java:5019)
+	at org.eclipse.swt.widgets.Display.windowProc(Display.java:5130)
+	at org.eclipse.swt.internal.win32.OS.CallWindowProc(Native Method)
+	at org.eclipse.swt.widgets.Tree.callWindowProc(Tree.java:1597)
+	at org.eclipse.swt.widgets.Tree.WM_LBUTTONDOWN(Tree.java:6574)
+	at org.eclipse.swt.widgets.Control.windowProc(Control.java:4999)
+	at org.eclipse.swt.widgets.Tree.windowProc(Tree.java:6106)
+	at org.eclipse.swt.widgets.Display.windowProc(Display.java:5130)
+	at org.eclipse.swt.internal.win32.OS.DispatchMessage(Native Method)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3746)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1160)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1051)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:687)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:590)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:193)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:615)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:563)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1415)
+!SESSION 2026-12-25 14:01:27.768 -----------------------------------------------
+eclipse.buildId=4.42.0.20261203-0506
+java.version=25.0.5.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-25 14:02:48.316
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-25 14:03:09.581
+!MESSAGE Logback config file: D:\Advance Java\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.301.20261109-0631.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-12-25 14:03:27.407
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\khush'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.ui 4 0 2026-12-25 14:42:47.482
+!MESSAGE Unhandled event loop exception
+!STACK 0
+org.eclipse.swt.SWTException: Widget is disposed
+	at org.eclipse.swt.SWT.error(SWT.java:4961)
+	at org.eclipse.swt.SWT.error(SWT.java:4876)
+	at org.eclipse.swt.SWT.error(SWT.java:4847)
+	at org.eclipse.swt.widgets.Widget.error(Widget.java:510)
+	at org.eclipse.swt.widgets.Widget.checkWidget(Widget.java:429)
+	at org.eclipse.swt.widgets.Menu.indexOf(Menu.java:809)
+	at org.eclipse.swt.widgets.Menu.wmTimer(Menu.java:1225)
+	at org.eclipse.swt.widgets.Control.WM_TIMER(Control.java:5870)
+	at org.eclipse.swt.widgets.Control.windowProc(Control.java:5047)
+	at org.eclipse.swt.widgets.Canvas.windowProc(Canvas.java:336)
+	at org.eclipse.swt.widgets.Decorations.windowProc(Decorations.java:1486)
+	at org.eclipse.swt.widgets.Shell.windowProc(Shell.java:2438)
+	at org.eclipse.swt.widgets.Display.windowProc(Display.java:5130)
+	at org.eclipse.swt.internal.win32.OS.TrackPopupMenu(Native Method)
+	at org.eclipse.swt.widgets.Menu._setVisible(Menu.java:235)
+	at org.eclipse.swt.widgets.Display.runPopups(Display.java:4201)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3742)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1160)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1051)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:687)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:590)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:193)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:615)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:563)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1415)
+
+!ENTRY org.eclipse.jdt.ui 2 10001 2026-12-25 14:51:49.627
+!MESSAGE An error occured trying to compute the folding regions for doPost. These folding regions will be skipped.
+!STACK 0
+org.eclipse.jdt.core.compiler.InvalidInputException: Invalid_Char_In_String
+	at org.eclipse.jdt.internal.compiler.parser.Scanner.invalidCharInString(Scanner.java:5523)
+	at org.eclipse.jdt.internal.compiler.parser.Scanner.scanForStringLiteral(Scanner.java:2021)
+	at org.eclipse.jdt.internal.compiler.parser.Scanner.getNextToken0(Scanner.java:1529)
+	at org.eclipse.jdt.internal.compiler.parser.Scanner.getNextToken(Scanner.java:1251)
+	at org.eclipse.jdt.internal.core.util.PublicScanner.getNextToken(PublicScanner.java:117)
+	at org.eclipse.jdt.ui.text.folding.DefaultJavaFoldingStructureProvider.populateProjectionRegions(DefaultJavaFoldingStructureProvider.java:1589)
+	at org.eclipse.jdt.ui.text.folding.DefaultJavaFoldingStructureProvider.computeProjectionRangesUsingTokensInSourceCode(DefaultJavaFoldingStructureProvider.java:1561)
+	at org.eclipse.jdt.ui.text.folding.DefaultJavaFoldingStructureProvider.computeFoldingStructure(DefaultJavaFoldingStructureProvider.java:1218)
+	at org.eclipse.jdt.ui.text.folding.DefaultJavaFoldingStructureProvider.computeFoldingStructure(DefaultJavaFoldingStructureProvider.java:1215)
+	at org.eclipse.jdt.ui.text.folding.DefaultJavaFoldingStructureProvider.processSourceReference(DefaultJavaFoldingStructureProvider.java:1101)
+	at org.eclipse.jdt.ui.text.folding.DefaultJavaFoldingStructureProvider.computeFoldingStructure(DefaultJavaFoldingStructureProvider.java:1088)
+	at org.eclipse.jdt.ui.text.folding.DefaultJavaFoldingStructureProvider.update(DefaultJavaFoldingStructureProvider.java:1012)
+	at org.eclipse.jdt.ui.text.folding.DefaultJavaFoldingStructureProvider$ElementChangedListener.elementChanged(DefaultJavaFoldingStructureProvider.java:473)
+	at org.eclipse.jdt.internal.core.DeltaProcessor$3.run(DeltaProcessor.java:1752)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.jdt.internal.core.DeltaProcessor.notifyListeners(DeltaProcessor.java:1740)
+	at org.eclipse.jdt.internal.core.DeltaProcessor.fireReconcileDelta(DeltaProcessor.java:1591)
+	at org.eclipse.jdt.internal.core.DeltaProcessor.fire(DeltaProcessor.java:1550)
+	at org.eclipse.jdt.internal.core.JavaModelOperation.run(JavaModelOperation.java:791)
+	at org.eclipse.jdt.internal.core.JavaModelOperation.runOperation(JavaModelOperation.java:816)
+	at org.eclipse.jdt.internal.core.CompilationUnit.reconcile(CompilationUnit.java:1433)
+	at org.eclipse.jdt.internal.ui.text.java.JavaReconcilingStrategy.reconcile(JavaReconcilingStrategy.java:132)
+	at org.eclipse.jdt.internal.ui.text.java.JavaReconcilingStrategy$1.run(JavaReconcilingStrategy.java:94)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.jdt.internal.ui.text.java.JavaReconcilingStrategy.reconcile(JavaReconcilingStrategy.java:91)
+	at org.eclipse.jdt.internal.ui.text.java.JavaReconcilingStrategy.reconcile(JavaReconcilingStrategy.java:158)
+	at org.eclipse.jdt.internal.ui.text.CompositeReconcilingStrategy.reconcile(CompositeReconcilingStrategy.java:94)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconcile(JavaCompositeReconcilingStrategy.java:107)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.process(MonoReconciler.java:77)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundWorker.run(AbstractReconciler.java:216)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-25 15:41:17.492
+!MESSAGE [LS:HTML Language Server (VSCode)][Error]	Unhandled exception: Unhandled method workspace/diagnostic
+Error: Unhandled method workspace/diagnostic
+    at xp (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:7:228)
+    at Cp (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:6:7617)
+    at Immediate.<anonymous> (file:///D:/eclipse-jee-2026-12-R-win32-x86_64/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.10.202611300937/node_modules/vscode-html-languageserver/dist/node/htmlServerMain.js:6:7287)
+    at process.processImmediate (node:internal/timers:574:21)
+!SESSION 2026-12-26 14:42:36.415 -----------------------------------------------
+eclipse.buildId=4.42.0.20261203-0506
+java.version=25.0.5.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-26 14:42:57.433
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-26 14:43:12.109
+!MESSAGE Logback config file: D:\Advance Java\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.301.20261109-0631.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-12-26 14:43:50.303
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\khush'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.

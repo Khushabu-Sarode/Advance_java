@@ -1,3 +1,5 @@
-2026/12/23-17:14:32.302 54e8 Recovering log #26
-2026/12/23-17:14:32.309 54e8 Delete type=0 #26
-2026/12/23-17:14:32.310 54e8 Delete type=3 #24
+2026/12/25-14:25:37.013 3aec Recovering log #41
+2026/12/25-14:25:37.014 3aec Level-0 table #43: started
+2026/12/25-14:25:37.017 3aec Level-0 table #43: 162 bytes OK
+2026/12/25-14:25:37.022 3aec Delete type=0 #41
+2026/12/25-14:25:37.022 3aec Delete type=3 #40

@@ -1,5 +1,5 @@
-2026/12/23-17:14:32.364 1330 Recovering log #28
-2026/12/23-17:14:32.364 1330 Level-0 table #31: started
-2026/12/23-17:14:32.374 1330 Level-0 table #31: 124 bytes OK
-2026/12/23-17:14:32.388 1330 Delete type=0 #28
-2026/12/23-17:14:32.388 1330 Delete type=3 #26
+2026/12/25-14:25:37.034 ddc Recovering log #48
+2026/12/25-14:25:37.034 ddc Level-0 table #50: started
+2026/12/25-14:25:37.038 ddc Level-0 table #50: 124 bytes OK
+2026/12/25-14:25:37.048 ddc Delete type=0 #48
+2026/12/25-14:25:37.049 ddc Delete type=3 #46
